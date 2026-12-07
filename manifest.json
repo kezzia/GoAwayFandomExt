@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Go Away Fandom!",
+  "version": "1.0",
+  "description": "Removes *.fandom.com entries from Google Search results.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/search*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
